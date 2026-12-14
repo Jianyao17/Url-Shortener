@@ -1,6 +1,6 @@
 using Asp.Versioning;
-using Microsoft.AspNetCore.Identity;
 using Scalar.AspNetCore;
+using Microsoft.AspNetCore.Identity;
 using UrlShortener.WebAPI.Database;
 using UrlShortener.WebAPI.Endpoints;
 using UrlShortener.WebAPI.Entities;
