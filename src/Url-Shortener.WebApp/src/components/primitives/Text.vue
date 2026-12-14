@@ -1,4 +1,8 @@
 <script setup lang="ts">
+defineOptions({
+  name: 'UiText',
+});
+
 type Variant = 'body' | 'label' | 'caption' | 'error'
 
 interface Props {

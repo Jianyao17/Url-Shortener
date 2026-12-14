@@ -1,4 +1,8 @@
 <script setup lang="ts">
+defineOptions({
+  name: 'UiBox',
+});
+
 interface Props {
   as?: keyof HTMLElementTagNameMap
 }

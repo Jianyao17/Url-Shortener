@@ -2,6 +2,10 @@
 import { computed } from 'vue';
 import { Icon } from '@iconify/vue';
 
+defineOptions({
+  name: 'UiButton',
+});
+
 type ButtonVariant = 'primary' | 'outline' | 'ghost' | 'neutral'
 type ButtonSize = 'sm' | 'md' | 'lg'
 

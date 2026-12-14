@@ -10,7 +10,7 @@ interface Props {
   }
 }
 
-const props = withDefaults(
+withDefaults(
   defineProps<Props>(), {
     position: () => ({ top: '16px', right: '16px' })
   });

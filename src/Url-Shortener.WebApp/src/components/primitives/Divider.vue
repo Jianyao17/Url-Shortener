@@ -1,3 +1,9 @@
+<script setup lang="ts">
+defineOptions({
+  name: 'UiDivider',
+});
+</script>
+
 <template>
   <hr class="ui-divider" />
 </template>

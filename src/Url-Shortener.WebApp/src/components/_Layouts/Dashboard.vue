@@ -5,6 +5,10 @@ import DashboardContent from './DashboardContent.vue';
 import DashboardSidebar from './DashboardSidebar.vue';
 import SidebarToggle from '../SidebarToggle.vue';
 
+defineOptions({
+  name: 'DashboardLayout',
+});
+
 const { 
   isCollapsed, isOpen, isMobile, 
   close, toggleCollapse, sidebarWidth } = useSidebar();
