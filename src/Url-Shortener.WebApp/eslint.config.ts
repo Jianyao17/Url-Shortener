@@ -62,23 +62,16 @@ export default defineConfigWithVueTs(
       'semi': ['error', 'always'],
 
       /* Vue spesifik */
-      
-      // Script tag left aligned
-      'vue/script-indent': ['error', 0, 
-      {
-        baseIndent: 0,
-        switchCase: 0
-      }],
 
       // Template indentation 2 spasi
       'vue/html-indent': ['error', 2],
 
       // Style tag left aligned
       'vue/block-tag-newline': ['error', 
-      {
-        singleline: 'always',
-        multiline: 'always'
-      }],
+        {
+          singleline: 'always',
+          multiline: 'always'
+        }],
     },
   }
 );
