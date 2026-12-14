@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import { useThemeStore } from '@/stores/theme.store';
-import { Icon } from '@iconify/vue'
+import { Icon } from '@iconify/vue';
 
-const themeStore = useThemeStore()
+const themeStore = useThemeStore();
 </script>
 
 <template>

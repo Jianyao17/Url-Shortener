@@ -1,10 +1,10 @@
-import { use } from 'echarts/core'
+import { use } from 'echarts/core';
 
 // Charts
 import { 
   BarChart, 
   LineChart 
-} from 'echarts/charts'
+} from 'echarts/charts';
 
 // Components
 import {
@@ -12,10 +12,10 @@ import {
   TooltipComponent,
   LegendComponent,
   AxisPointerComponent,
-} from 'echarts/components'
+} from 'echarts/components';
 
 // Renderer
-import { SVGRenderer } from 'echarts/renderers'
+import { SVGRenderer } from 'echarts/renderers';
 
 use([
   BarChart,
@@ -25,6 +25,6 @@ use([
   LegendComponent,
   AxisPointerComponent,
   SVGRenderer,
-])
+]);
 
 

@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { computed } from 'vue'
-import { Icon } from '@iconify/vue'
+import { computed } from 'vue';
+import { Icon } from '@iconify/vue';
 
 type ButtonVariant = 'primary' | 'outline' | 'ghost' | 'neutral'
 type ButtonSize = 'sm' | 'md' | 'lg'
@@ -17,22 +17,21 @@ interface Props {
 
 const props = withDefaults(
   defineProps<Props>(), 
-{
-  variant: 'primary',
-  size: 'md',
-  type: 'button',
-  disabled: false,
-  active: false,
-})
+  {
+    variant: 'primary',
+    size: 'md',
+    type: 'button',
+    disabled: false,
+    active: false,
+  });
 
 const classes = computed(() => 
-[
-  'ui-button',
-  `ui-button--${props.variant}`,
-  `ui-button--${props.size}`,
-  { 'is-active': props.active },
-])
-
+  [
+    'ui-button',
+    `ui-button--${props.variant}`,
+    `ui-button--${props.size}`,
+    { 'is-active': props.active },
+  ]);
 </script>
 
 <template>
@@ -42,20 +41,20 @@ const classes = computed(() =>
     :class="classes"
   >
     <Icon v-if="leadingIcon"
-      class="ui-button__icon"
-      :icon="leadingIcon"
-      :inline="true"
+          class="ui-button__icon"
+          :icon="leadingIcon"
+          :inline="true"
     />
 
     <span v-if="$slots.default" 
-      class="ui-button__content">
+          class="ui-button__content">
       <slot />
     </span>
 
     <Icon v-if="trailingIcon"
-      class="ui-button__icon"
-      :icon="trailingIcon"
-      :inline="true"
+          class="ui-button__icon"
+          :icon="trailingIcon"
+          :inline="true"
     />
   </button>
 </template>

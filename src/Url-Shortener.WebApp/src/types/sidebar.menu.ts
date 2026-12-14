@@ -24,4 +24,4 @@ export const sidebarMenu: SidebarMenuItem[] =
     icon: 'mdi:cog',
     to: '/settings',
   },
-]
+];

@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { computed, useSlots } from 'vue'
-import { Icon } from '@iconify/vue'
+import { computed, useSlots } from 'vue';
+import { Icon } from '@iconify/vue';
 
 type InputType = 'text' | 'password' | 'email' | 'number' | 'url'
 
@@ -16,26 +16,26 @@ interface Props {
   errorMessage?: string
 }
 
-const slots = useSlots()
-const hasTrailing = computed(() => !!slots.trailing)
+const slots = useSlots();
+const hasTrailing = computed(() => !!slots.trailing);
 
 const props = withDefaults(
   defineProps<Props>(), 
-{
-  type: 'text',
-  label: '',
-  placeholder: '',
-  required: false,
-  readonly: false,
-  disabled: false,
-  error: false,
-  errorMessage: '',
-})
+  {
+    type: 'text',
+    label: '',
+    placeholder: '',
+    required: false,
+    readonly: false,
+    disabled: false,
+    error: false,
+    errorMessage: '',
+  });
 
 
 const emit = defineEmits<{
   (e: 'update:modelValue', value: string | number): void
-}>()
+}>();
 
 const inputClasses = computed(() => [
   'ui-input-field',
@@ -45,8 +45,7 @@ const inputClasses = computed(() => [
     'has-icon': !!props.leadingIcon,
     'has-trailing': hasTrailing.value,
   },
-])
-
+]);
 </script>
 
 <template>

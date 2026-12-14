@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import HomeLayout from '@/components/home/HomeLayout.vue'
-import HeroSection from '@/components/home/HeroSection.vue'
-import FeatureCard from '@/components/home/FeatureCard.vue'
-import { ref } from 'vue'
+import HomeLayout from '@/components/home/HomeLayout.vue';
+import HeroSection from '@/components/home/HeroSection.vue';
+import FeatureCard from '@/components/home/FeatureCard.vue';
+import { ref } from 'vue';
 
 const features = ref([
   {
@@ -20,7 +20,7 @@ const features = ref([
     title: 'Secure & Reliable',
     description: 'Our platform is built with security in mind, ensuring your links are always safe.'
   }
-])
+]);
 </script>
 
 <template>

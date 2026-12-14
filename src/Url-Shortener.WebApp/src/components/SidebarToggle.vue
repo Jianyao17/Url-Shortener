@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Icon } from '@iconify/vue'
+import { Icon } from '@iconify/vue';
 
 interface Props {
   position?: {
@@ -9,12 +9,13 @@ interface Props {
     right?: string | number
   }
 }
+
 const props = withDefaults(
   defineProps<Props>(), {
     position: () => ({ top: '16px', right: '16px' })
-})
+  });
 
-defineEmits(['click'])
+defineEmits(['click']);
 </script>
 
 <template>

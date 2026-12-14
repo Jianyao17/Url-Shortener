@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import HomeFooter from './HomeFooter.vue'
-import { Icon } from '@iconify/vue'
-import { useThemeStore } from '@/stores/theme.store'
+import HomeFooter from './HomeFooter.vue';
+import { Icon } from '@iconify/vue';
+import { useThemeStore } from '@/stores/theme.store';
 
-const themeStore = useThemeStore()
+const themeStore = useThemeStore();
 </script>
 
 <template>

@@ -3,7 +3,7 @@ import { useThemeStore } from '@/stores/theme.store';
 import { onMounted } from 'vue';
 
 const themeStore = useThemeStore();
-onMounted(() => themeStore.initTheme())
+onMounted(() => themeStore.initTheme());
 </script>
 
 <template>

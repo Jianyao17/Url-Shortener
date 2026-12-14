@@ -6,7 +6,6 @@ import TableHead from './TableHead.vue';
 import TableRoot from './TableRoot.vue';
 import TableRow from './TableRow.vue';
 
-
 const users = [
   { id: 1, name: 'Alice Johnson', email: 'alice@email.com' },
   { id: 2, name: 'Bob Smith', email: 'bob@email.com' },
@@ -27,11 +26,12 @@ const users = [
   { id: 5, name: 'Ethan Hunt', email: 'ethan@email.com' },
   { id: 5, name: 'Ethan Hunt', email: 'ethan@email.com' },
   { id: 5, name: 'Ethan Hunt', email: 'ethan@email.com' },
-]
+];
 
-const log = (msg: string) => {
+const log = (msg: string) =>
+{
   console.log(msg);
-}
+};
 </script>
 
 <template>

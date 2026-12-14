@@ -1,12 +1,12 @@
 <script setup lang="ts">
-import { useThemeStore } from "@/stores/theme.store";
-import Button from "@/components/Button.vue";
-import InputField from "@/components/InputField.vue";
-import MetricCard from "@/components/MetricCard.vue";
-import BarChart from "@/components/charts/BarChart.vue";
-import LineChart from "@/components/charts/LineChart.vue";
-import ChartCard from "@/components/ChartCard.vue";
-import Table from "@/components/tables/Table.vue";
+import { useThemeStore } from '@/stores/theme.store';
+import Button from '@/components/Button.vue';
+import InputField from '@/components/InputField.vue';
+import MetricCard from '@/components/MetricCard.vue';
+import BarChart from '@/components/charts/BarChart.vue';
+import LineChart from '@/components/charts/LineChart.vue';
+import ChartCard from '@/components/ChartCard.vue';
+import Table from '@/components/tables/Table.vue';
 
 const themeStore = useThemeStore();
 
@@ -62,8 +62,8 @@ const lineChartData = [100, 180, 130, 90, 60, 140];
     leadingIcon="mdi:link-variant"
   />
   <Button variant="primary" size="md"
-  @click="themeStore.toggleTheme" 
-  leadingIcon="tabler:square-rounded-plus"
+          @click="themeStore.toggleTheme"
+          leadingIcon="tabler:square-rounded-plus"
   >
     Toggle Theme
   </Button>

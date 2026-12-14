@@ -5,9 +5,9 @@ interface Props {
 
 withDefaults(
   defineProps<Props>(), 
-{
-  as: 'div',
-})
+  {
+    as: 'div',
+  });
 </script>
 
 <template>

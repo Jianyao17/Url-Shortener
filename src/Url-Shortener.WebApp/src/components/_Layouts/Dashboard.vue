@@ -9,7 +9,7 @@ const {
   isCollapsed, isOpen, isMobile, 
   close, toggleCollapse, sidebarWidth } = useSidebar();
 
-const paddingLeft = computed(() => isMobile.value ? 24 : 16)
+const paddingLeft = computed(() => isMobile.value ? 24 : 16);
 </script>
 
 <template>

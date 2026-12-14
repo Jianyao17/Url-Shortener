@@ -1,28 +1,29 @@
 <script setup lang="ts">
-import { ref } from 'vue'
-import AuthLayout from '@/components/_Layouts/AuthLayout.vue'
-import InputField from '@/components/InputField.vue'
-import Button from '@/components/Button.vue'
-import GoogleButton from '@/components/GoogleButton.vue'
+import { ref } from 'vue';
+import AuthLayout from '@/components/_Layouts/AuthLayout.vue';
+import InputField from '@/components/InputField.vue';
+import Button from '@/components/Button.vue';
+import GoogleButton from '@/components/GoogleButton.vue';
 
-const name = ref('')
-const email = ref('')
-const password = ref('')
-const confirmPassword = ref('')
-const loading = ref(false)
+const name = ref('');
+const email = ref('');
+const password = ref('');
+const confirmPassword = ref('');
+const loading = ref(false);
 
 function submit() 
 {
-  loading.value = true
+  loading.value = true;
   // TODO: validation + API
-  setTimeout(() => {
-    loading.value = false
-  }, 1000)
+  setTimeout(() =>
+  {
+    loading.value = false;
+  }, 1000);
 }
 
 function registerWithGoogle() 
 {
-  console.log('Register with Google')
+  console.log('Register with Google');
 }
 </script>
 
@@ -62,8 +63,8 @@ function registerWithGoogle()
       />
 
       <Button class="submit-button"
-        type="submit"
-        :loading="loading"
+              type="submit"
+              :loading="loading"
       >
         Create account
       </Button>

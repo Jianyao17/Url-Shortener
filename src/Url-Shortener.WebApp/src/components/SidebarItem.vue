@@ -1,27 +1,27 @@
 <script setup lang="ts">
-import { computed } from 'vue'
-import { Icon } from '@iconify/vue'
-import { useRoute, useRouter } from 'vue-router'
+import { computed } from 'vue';
+import { Icon } from '@iconify/vue';
+import { useRoute, useRouter } from 'vue-router';
 import type { SidebarMenuItem } from '@/types/sidebar.menu';
 
 const props = defineProps<{
   item: SidebarMenuItem
   collapsed?: boolean
-}>()
+}>();
 
-const route = useRoute()
-const router = useRouter()
+const route = useRoute();
+const router = useRouter();
 
 const isActive = computed(() => 
 {
-  if (!props.item.to) return false
-  return route.path === props.item.to
-})
+  if (!props.item.to) return false;
+  return route.path === props.item.to;
+});
 
 function navigate() 
 {
-  if (props.item.disabled || !props.item.to) return
-  router.push(props.item.to)
+  if (props.item.disabled || !props.item.to) return;
+  router.push(props.item.to);
 }
 </script>
 

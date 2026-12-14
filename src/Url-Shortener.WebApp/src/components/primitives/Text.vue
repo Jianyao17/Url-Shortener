@@ -8,10 +8,10 @@ interface Props {
 
 withDefaults(
   defineProps<Props>(), 
-{
-  as: 'span',
-  variant: 'body',
-})
+  {
+    as: 'span',
+    variant: 'body',
+  });
 </script>
 
 <template>

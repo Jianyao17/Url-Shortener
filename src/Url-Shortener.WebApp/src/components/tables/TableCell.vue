@@ -1,5 +1,4 @@
 <script setup lang="ts">
-
 interface Props {
   as?: 'td' | 'th'
   align?: 'left' | 'center' | 'right'
@@ -8,10 +7,10 @@ interface Props {
 
 withDefaults(
   defineProps<Props>(), 
-{
-  as: 'td',
-  align: 'left',
-})
+  {
+    as: 'td',
+    align: 'left',
+  });
 </script>
 
 <template>

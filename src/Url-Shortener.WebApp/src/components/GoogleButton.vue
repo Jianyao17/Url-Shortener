@@ -6,18 +6,17 @@ defineProps({
     type: String,
     default: 'Continue with Google',
   },
-})
-
+});
 </script>
 
 <template>
   <button
-      type="button"
-      class="google-login-btn"
-    >
-      <Icon icon="logos:google-icon" width="18" />
-      <span>{{ text }}</span>
-    </button>
+    type="button"
+    class="google-login-btn"
+  >
+    <Icon icon="logos:google-icon" width="18" />
+    <span>{{ text }}</span>
+  </button>
 </template>
 
 <style scoped>

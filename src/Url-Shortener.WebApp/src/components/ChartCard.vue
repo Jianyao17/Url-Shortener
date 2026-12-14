@@ -1,12 +1,10 @@
 <script setup lang="ts">
-import { Icon } from '@iconify/vue'
+import { Icon } from '@iconify/vue';
 
 const props = defineProps<{
   title: string
   icon?: string
-
-}>()
-
+}>();
 </script>
 
 <template>
@@ -134,5 +132,4 @@ const props = defineProps<{
 .dark .ui-chart-card:hover {
   --chart-accent: var(--neutral-200);
 }
-
 </style>

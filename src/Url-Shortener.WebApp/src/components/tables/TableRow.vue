@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed } from 'vue'
+import { computed } from 'vue';
 
 interface Props {
   selectable?: boolean
@@ -9,21 +9,21 @@ interface Props {
 
 const props = withDefaults(
   defineProps<Props>(), 
-{
-  selectable: false,
-  selected: false,
-  devider: true,
-})
+  {
+    selectable: false,
+    selected: false,
+    devider: true,
+  });
 
 const rowClasses = computed(() => 
-[
-  'ui-table__row',
-  {
-    'is-selectable': props.selectable,
-    'is-selected': props.selected,
-    'has-devider': props.devider,
-  },
-])
+  [
+    'ui-table__row',
+    {
+      'is-selectable': props.selectable,
+      'is-selected': props.selected,
+      'has-devider': props.devider,
+    },
+  ]);
 </script>
 
 <template>

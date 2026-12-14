@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Icon } from '@iconify/vue'
+import { Icon } from '@iconify/vue';
 import { sidebarMenu } from '@/types/sidebar.menu';
 import SidebarItem from '@/components/SidebarItem.vue';
 import ProfileMenu from '../ProfileMenu.vue';
@@ -9,20 +9,20 @@ defineProps<{
   collapsed: boolean
   open: boolean
   mobile: boolean
-}>()
+}>();
 
-defineEmits(['close'])
+defineEmits(['close']);
 </script>
 
 <template>
   <aside 
-      class="dashboard-sidebar"
-      :class="{
-        'is-collapsed': collapsed && !mobile,
-        'is-open': mobile && open,
-        'is-mobile': mobile,
-      }"
-    >
+    class="dashboard-sidebar"
+    :class="{
+      'is-collapsed': collapsed && !mobile,
+      'is-open': mobile && open,
+      'is-mobile': mobile,
+    }"
+  >
     <!-- LOGO -->
     <div class="sidebar-logo">
       <Icon icon="mdi:hexagon-outline" width="28" />
@@ -42,10 +42,10 @@ defineEmits(['close'])
     <!-- PROFILE -->
     <div class="sidebar-bottom">
       <ProfileMenu block
-        name="John Doe"
-        plan="Pro Plan"
-        avatar="https://i.pravatar.cc/150?img=3"
-        :collapsed="collapsed"
+                   name="John Doe"
+                   plan="Pro Plan"
+                   avatar="https://i.pravatar.cc/150?img=3"
+                   :collapsed="collapsed"
       >
         <template #menu>
           <button

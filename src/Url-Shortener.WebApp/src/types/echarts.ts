@@ -2,7 +2,7 @@
 import type { 
   BarSeriesOption, 
   LineSeriesOption 
-} from 'echarts/charts'
+} from 'echarts/charts';
 
 // Components
 import type {
@@ -10,10 +10,10 @@ import type {
   TooltipComponentOption,
   LegendComponentOption,
   AxisPointerComponentOption
-} from 'echarts/components'
+} from 'echarts/components';
 
 // Compose Option
-import type { ComposeOption } from 'echarts/core'
+import type { ComposeOption } from 'echarts/core';
 
 // Export a composed option type
 export type EChartsOption = ComposeOption<

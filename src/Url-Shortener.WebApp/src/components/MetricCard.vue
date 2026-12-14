@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { computed } from 'vue'
-import { Icon } from '@iconify/vue'
+import { computed } from 'vue';
+import { Icon } from '@iconify/vue';
 
 type Trend = 'up' | 'down' | 'neutral'
 type ChangeType = 'percent' | 'number'
@@ -14,40 +14,39 @@ const props = defineProps<{
   icon?: string
   trend?: Trend
   loading?: boolean
-}>()
+}>();
 
 const resolvedTrend = computed<Trend>(() => 
 {
-  if (props.trend) return props.trend
-  if (props.change == null) return 'neutral'
-  return props.change >= 0 ? 'up' : 'down'
-})
+  if (props.trend) return props.trend;
+  if (props.change == null) return 'neutral';
+  return props.change >= 0 ? 'up' : 'down';
+});
 
 const trendIcon = computed(() => 
 {
-  if (resolvedTrend.value === 'up') return 'mdi:arrow-up'
-  if (resolvedTrend.value === 'down') return 'mdi:arrow-down'
-  return 'mdi:minus'
-})
+  if (resolvedTrend.value === 'up') return 'mdi:arrow-up';
+  if (resolvedTrend.value === 'down') return 'mdi:arrow-down';
+  return 'mdi:minus';
+});
 
-const trendClass = computed(() => `is-${resolvedTrend.value}`)
+const trendClass = computed(() => `is-${resolvedTrend.value}`);
 const formattedChange = computed(() => 
 {
-  if (props.change == null) return ''
+  if (props.change == null) return '';
 
-  const value = Math.abs(props.change)
+  const value = Math.abs(props.change);
   const sign =
     resolvedTrend.value === 'up'
       ? '+'
       : resolvedTrend.value === 'down'
-      ? '−'
-      : ''
+        ? '−'
+        : '';
 
   return props.changeType === 'number'
     ? `${sign}${value}`
-    : `${sign}${value}%`
-})
-
+    : `${sign}${value}%`;
+});
 </script>
 
 <template>

@@ -10,16 +10,17 @@ defineProps<{
   block?: boolean
   align?: 'left' | 'right'
   collapsed?: boolean
-}>()
+}>();
 
-const isOpen = ref(false)
-const menuRef = ref<HTMLElement | null>(null)
+const isOpen = ref(false);
+const menuRef = ref<HTMLElement | null>(null);
 
-function toggle() {
-  isOpen.value = !isOpen.value
+function toggle()
+{
+  isOpen.value = !isOpen.value;
 }
 
-onClickOutside(menuRef, () => (isOpen.value = false))
+onClickOutside(menuRef, () => (isOpen.value = false));
 </script>
 
 <template>
