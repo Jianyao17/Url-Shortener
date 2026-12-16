@@ -31,7 +31,7 @@ internal static class UsersAuthEndpoints
             .MapGroup("/api/v{apiVersion:apiVersion}/auth")
             .WithApiVersionSet(apiVersionSet)
             .ProducesValidationProblem()
-            .WithOpenApi().WithTags("Authentication");
+            .WithTags("Authentication");
 
         
         // Get current user info

@@ -19,7 +19,7 @@ internal static class ShortUrlsEndpoints
             .MapGroup("/api/v{apiVersion:apiVersion}")
             .WithApiVersionSet(apiVersionSet)
             .ProducesValidationProblem()
-            .WithOpenApi().WithTags("URLs Manager");
+            .WithTags("URLs Manager");
 
         urlManagerGroup.MapPost("/shorten",
             async (ShortenUrlRequest request, UrlShortenerService urlShortenerService) =>

@@ -36,8 +36,8 @@ builder.Services.AddApiVersioning(options =>
 {
     options.GroupNameFormat = "'v'V";
     options.SubstituteApiVersionInUrl = true;
-});
-builder.Services.AddOpenApi();
+})
+.AddOpenApi();
 
 // Application Services
 builder.Services.AddScoped<JwtIdentityService>();
@@ -47,7 +47,7 @@ var app = builder.Build();
 
 if (app.Environment.IsDevelopment())
 {
-    app.MapOpenApi();
+    app.MapOpenApi().WithDocumentPerVersion();
     app.MapScalarApiReference();
     app.UseDeveloperExceptionPage();
     

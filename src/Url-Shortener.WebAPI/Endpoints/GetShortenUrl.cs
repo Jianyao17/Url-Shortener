@@ -17,7 +17,6 @@ internal static class GetShortenUrl
                 ? Results.NotFound("Short URL not found.")
                 : Results.Redirect(originalUrl);
         })
-        .WithOpenApi()
         .WithDescription("Retrieves the original URL for the given short code and redirects to it.")
         .WithSummary("Get Original URL")
         .WithName("GetOriginalUrl")
